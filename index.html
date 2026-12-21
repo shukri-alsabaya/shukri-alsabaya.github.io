@@ -30,3 +30,481 @@
 </main><footer class="footer">© <span id="year"></span> Shukri Alsabaya · Engineering Portfolio</footer>
 <script>const b=document.getElementById('lang');b.addEventListener('click',()=>{document.body.classList.toggle('english');const en=document.body.classList.contains('english');document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';b.textContent=en?'العربية':'English'});document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="المهندس شكري السبايا - مهندس كهرباء. تصميم الأنظمة الكهربائية والدراسات الفنية والطاقة الشمسية والتيار الخفيف والإشراف الهندسي.">
+<title>المهندس شكري السبايا | SHUKRI ENGINEERING</title>
+
+<style>
+:root{
+--navy:#10243d;
+--navy2:#183653;
+--gold:#d7ad59;
+--ink:#1d2938;
+--muted:#667487;
+--paper:#f5f7fa;
+--white:#fff;
+--line:#e4e9ef
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;font-family:Tahoma,Arial,sans-serif;
+background:var(--paper);color:var(--ink);line-height:1.8
+}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
+.top{
+background:var(--navy);color:white;position:sticky;
+top:0;z-index:10;box-shadow:0 5px 18px #07182b24
+}
+.nav{
+display:flex;align-items:center;justify-content:space-between;
+gap:18px;padding:13px 0
+}
+.brand{font-weight:800;letter-spacing:.3px}
+.brand small{
+display:block;color:#cbd7e4;font-size:11px;letter-spacing:1.2px
+}
+.links{display:flex;gap:18px;align-items:center;font-size:13px}
+.links a{color:#e8eef5}
+.lang{
+border:1px solid #7890a8;background:transparent;color:white;
+border-radius:9px;padding:7px 12px;cursor:pointer
+}
+.hero{
+background:linear-gradient(120deg,#0d2037,#183c5b 70%,#234b68);
+color:white;padding:78px 0 70px;position:relative;overflow:hidden
+}
+.hero:after{
+content:"";position:absolute;width:430px;height:430px;
+border:1px solid #ffffff1c;border-radius:50%;
+left:-120px;top:-180px;
+box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06
+}
+.eyebrow{color:var(--gold);font-weight:bold;font-size:13px}
+.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.3;margin:12px 0}
+.hero p{max-width:700px;color:#d9e3ec;font-size:17px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{
+display:inline-block;padding:11px 19px;border-radius:9px;
+font-weight:bold;font-size:14px;text-align:center
+}
+.primary{background:var(--gold);color:#14263a}
+.outline{border:1px solid #9eb0c2;color:white}
+.whatsapp{background:#168b54;color:white}
+.section{padding:58px 0}
+.section h2{font-size:27px;color:var(--navy);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 25px}
+.grid{
+display:grid;grid-template-columns:repeat(3,1fr);gap:17px
+}
+.card{
+background:white;border:1px solid var(--line);border-radius:15px;
+padding:22px;box-shadow:0 8px 24px #10243d08
+}
+.num{color:var(--gold);font-weight:800;font-size:12px}
+.card h3{color:var(--navy);margin:7px 0;font-size:18px}
+.card p{color:var(--muted);font-size:14px;margin:0}
+.about{background:white;border-block:1px solid var(--line)}
+.aboutgrid{
+display:grid;grid-template-columns:1.2fr .8fr;gap:30px;
+align-items:center
+}
+.panel{
+background:var(--navy);color:white;border-radius:16px;padding:25px
+}
+.panel strong{color:var(--gold)}
+.project{
+border:1px solid #e0e7ee;background:#fff;
+border-radius:14px;padding:20px
+}
+.project h3{margin:0 0 5px;color:var(--navy)}
+.project p{margin:0;color:var(--muted);font-size:14px}
+.tag{
+display:inline-block;background:#eef3f7;color:#31506c;
+border-radius:20px;padding:4px 10px;font-size:11px;
+margin:10px 4px 0 0
+}
+.contact{background:var(--navy);color:white}
+.contact h2{color:white}
+.contact .sub{color:#cbd7e4}
+.contactbox{
+display:flex;align-items:center;justify-content:space-between;
+gap:20px;flex-wrap:wrap
+}
+.contact-note{color:#cbd7e4;font-size:15px}
+.footer{
+background:#0b1a2b;color:#aebdca;
+text-align:center;padding:18px;font-size:12px
+}
+.en{display:none}
+body.english{direction:ltr}
+body.english .ar{display:none}
+body.english .en{display:initial}
+body.english .links{font-size:12px}
+@media(max-width:800px){
+.links{display:none}
+.grid{grid-template-columns:repeat(2,1fr)}
+.aboutgrid{grid-template-columns:1fr}
+.hero{padding:58px 0}
+.section{padding:43px 0}
+}
+@media(max-width:520px){
+.grid{grid-template-columns:1fr}
+.hero p{font-size:15px}
+.nav{padding:11px 0}
+}
+</style>
+</head>
+
+<body>
+
+<header class="top">
+<div class="wrap nav">
+<a class="brand" href="#home">
+SHUKRI ENGINEERING
+<small>ENGINEERING PORTFOLIO</small>
+</a>
+
+<nav class="links">
+<a href="#about"><span class="ar">نبذة عني</span><span class="en">About</span></a>
+<a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+<a href="#projects"><span class="ar">المشاريع</span><span class="en">Projects</span></a>
+<a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+</nav>
+
+<button class="lang" id="lang">English</button>
+</div>
+</header>
+
+<main>
+
+<!-- الصفحة الرئيسية -->
+<section class="hero" id="home">
+<div class="wrap">
+
+<div class="eyebrow">
+<span class="ar">معرض الأعمال الهندسية</span>
+<span class="en">ENGINEERING PORTFOLIO</span>
+</div>
+
+<h1>
+<span class="ar">المهندس شكري السبايا</span>
+<span class="en">Engineer Shukri Alsabaya</span>
+</h1>
+
+<h2 style="color:#e5bd70;margin:0;font-size:clamp(18px,3vw,25px)">
+<span class="ar">مهندس كهرباء</span>
+<span class="en">Electrical Engineer</span>
+</h2>
+
+<p>
+<span class="ar">
+تصميم الأنظمة الكهربائية، إعداد الدراسات والحسابات الفنية،
+تصميم أنظمة التيار الخفيف والطاقة الشمسية،
+والإشراف الهندسي على تنفيذ المشاريع.
+</span>
+<span class="en">
+Electrical systems design, engineering studies,
+low-current systems, solar power solutions,
+and engineering supervision of projects.
+</span>
+</p>
+
+<div class="actions">
+<a class="btn primary" href="#projects">
+<span class="ar">استعرض أعمالي</span>
+<span class="en">View My Work</span>
+</a>
+
+<a class="btn outline" href="#contact">
+<span class="ar">تواصل معي</span>
+<span class="en">Contact Me</span>
+</a>
+
+<a class="btn whatsapp" href="https://wa.me/967771665711" target="_blank" rel="noopener">
+<span class="ar">واتساب مباشر</span>
+<span class="en">WhatsApp Me</span>
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- نبذة عني -->
+<section class="section" id="about">
+<div class="wrap aboutgrid">
+
+<div>
+<h2>
+<span class="ar">نبذة عني</span>
+<span class="en">About Me</span>
+</h2>
+
+<p class="sub">
+<span class="ar">
+المهندس شكري السبايا – مهندس كهرباء.
+متخصص في تصميم الأنظمة الكهربائية وإعداد الدراسات
+والحسابات الفنية والإشراف الهندسي على تنفيذ المشاريع.
+</span>
+<span class="en">
+Shukri Alsabaya – Electrical Engineer.
+Specialized in electrical systems design,
+technical studies, engineering calculations,
+and supervision of project implementation.
+</span>
+</p>
+
+<p>
+<span class="ar">
+أهتم بتقديم الحلول الهندسية المتكاملة للمباني والمنشآت،
+ومراجعة المخططات والمواصفات الفنية،
+وتحقيق متطلبات الجودة والسلامة والكفاءة التشغيلية.
+كما أعمل على تطوير التصاميم الهندسية ومواكبة التقنيات
+الحديثة في مجال الكهرباء والطاقة وأنظمة المباني.
+</span>
+<span class="en">
+I focus on providing integrated engineering solutions
+for buildings and facilities, reviewing drawings
+and technical specifications, and supporting quality,
+safety, and operational efficiency.
+</span>
+</p>
+</div>
+
+<div class="panel">
+<strong>
+<span class="ar">مجالات العمل</span>
+<span class="en">Core Expertise</span>
+</strong>
+
+<p>
+<span class="ar">
+التصميم الهندسي<br>
+الدراسات والحسابات الفنية<br>
+أنظمة الطاقة والكهرباء<br>
+التيار الخفيف<br>
+الإشراف على التنفيذ
+</span>
+<span class="en">
+Engineering Design<br>
+Technical Studies<br>
+Electrical & Power Systems<br>
+Low-Current Systems<br>
+Engineering Supervision
+</span>
+</p>
+
+<hr style="border:0;border-top:1px solid #ffffff30">
+
+<small>
+<span class="ar">SHUKRI ENGINEERING – معرض الأعمال الهندسية</span>
+<span class="en">SHUKRI ENGINEERING – Engineering Portfolio</span>
+</small>
+</div>
+
+</div>
+</section>
+
+<!-- الخدمات -->
+<section class="section" id="services">
+<div class="wrap">
+
+<h2>
+<span class="ar">الخدمات والتخصصات الهندسية</span>
+<span class="en">Engineering Services & Expertise</span>
+</h2>
+
+<p class="sub">
+<span class="ar">مجموعة من الخدمات الهندسية في مجال الكهرباء وأنظمة المباني.</span>
+<span class="en">Engineering services in electrical and building systems.</span>
+</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="num">01 / ELECTRICAL</div>
+<h3><span class="ar">التصميم الكهربائي</span><span class="en">Electrical Design</span></h3>
+<p><span class="ar">تصميم الإنارة والقوى والمخارج وتوزيع الأحمال واللوحات الكهربائية.</span><span class="en">Lighting, power, outlets, load distribution and electrical panels.</span></p>
+</div>
+
+<div class="card">
+<div class="num">02 / SINGLE LINE</div>
+<h3>Single Line Diagram</h3>
+<p><span class="ar">إعداد مخططات أحادية الخط ومخططات التوزيع وجداول اللوحات.</span><span class="en">Single-line diagrams, distribution drawings and panel schedules.</span></p>
+</div>
+
+<div class="card">
+<div class="num">03 / LOW CURRENT</div>
+<h3><span class="ar">أنظمة التيار الخفيف</span><span class="en">Low-Current Systems</span></h3>
+<p>CCTV, Data, Networks, Audio, Intercom & MATV.</p>
+</div>
+
+<div class="card">
+<div class="num">04 / SOLAR & UPS</div>
+<h3><span class="ar">الطاقة الشمسية وUPS</span><span class="en">Solar & UPS Systems</span></h3>
+<p><span class="ar">دراسة الأحمال واختيار المحولات والبطاريات وأنظمة الطاقة الاحتياطية.</span><span class="en">Load studies, inverters, batteries and backup power systems.</span></p>
+</div>
+
+<div class="card">
+<div class="num">05 / GROUNDING</div>
+<h3><span class="ar">التأريض والحماية من الصواعق</span><span class="en">Grounding & Lightning Protection</span></h3>
+<p><span class="ar">تصميم أنظمة التأريض والحماية من الصواعق والحماية الكهربائية.</span><span class="en">Earthing, lightning protection and electrical safety systems.</span></p>
+</div>
+
+<div class="card">
+<div class="num">06 / TECHNICAL STUDIES</div>
+<h3><span class="ar">الدراسات الفنية</span><span class="en">Technical Studies</span></h3>
+<p><span class="ar">إعداد جداول الكميات والمواصفات الفنية والحسابات الهندسية.</span><span class="en">BOQs, technical specifications and engineering calculations.</span></p>
+</div>
+
+<div class="card">
+<div class="num">07 / LIGHTING</div>
+<h3><span class="ar">أنظمة الإنارة</span><span class="en">Lighting Systems</span></h3>
+<p><span class="ar">دراسة وتصميم الإنارة الداخلية والخارجية واختيار وحدات الإنارة المناسبة.</span><span class="en">Interior and exterior lighting design and luminaire selection.</span></p>
+</div>
+
+<div class="card">
+<div class="num">08 / SUPERVISION</div>
+<h3><span class="ar">الإشراف الهندسي</span><span class="en">Engineering Supervision</span></h3>
+<p><span class="ar">الإشراف على التنفيذ ومراجعة المواد والمخططات ومتابعة الأعمال بالموقع.</span><span class="en">Site supervision, material review, drawing coordination and inspection.</span></p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- معرض المشاريع -->
+<section class="section about" id="projects">
+<div class="wrap">
+
+<h2>
+<span class="ar">معرض المشاريع والأعمال الهندسية</span>
+<span class="en">Engineering Projects Portfolio</span>
+</h2>
+
+<p class="sub">
+<span class="ar">
+نماذج من مجالات المشاريع التي يمكن عرض الدراسات والمخططات
+والصور والملفات الفنية الخاصة بها.
+</span>
+<span class="en">
+Project categories for displaying engineering studies,
+drawings, images and technical documents.
+</span>
+</p>
+
+<div class="grid">
+
+<div class="project">
+<h3><span class="ar">تصميم مبنى سكني</span><span class="en">Residential Building</span></h3>
+<p><span class="ar">مخططات الإنارة والقوى وتوزيع اللوحات وجداول الأحمال.</span><span class="en">Lighting, power, panel distribution and load schedules.</span></p>
+<span class="tag">Electrical</span><span class="tag">Design</span>
+</div>
+
+<div class="project">
+<h3><span class="ar">مشروع مسجد</span><span class="en">Mosque Project</span></h3>
+<p><span class="ar">أنظمة الكهرباء والصوتيات والكاميرات والشبكات والحماية من الصواعق.</span><span class="en">Electrical, audio, CCTV, networks and lightning protection.</span></p>
+<span class="tag">Low Current</span><span class="tag">Engineering</span>
+</div>
+
+<div class="project">
+<h3><span class="ar">منظومة الطاقة الشمسية</span><span class="en">Solar Power System</span></h3>
+<p><span class="ar">دراسة الأحمال واختيار المحولات والبطاريات وتحديد مدة الاحتياط.</span><span class="en">Load assessment, inverter and battery selection.</span></p>
+<span class="tag">Solar</span><span class="tag">Energy</span>
+</div>
+
+<div class="project">
+<h3><span class="ar">أنظمة كاميرات المراقبة</span><span class="en">CCTV Systems</span></h3>
+<p><span class="ar">تصميم شبكات الكاميرات وأنظمة التسجيل والعرض والربط الشبكي.</span><span class="en">Camera networks, recording, display and network integration.</span></p>
+<span class="tag">CCTV</span><span class="tag">Network</span>
+</div>
+
+<div class="project">
+<h3><span class="ar">أنظمة التأريض والصواعق</span><span class="en">Earthing & Lightning Protection</span></h3>
+<p><span class="ar">دراسات التأريض وتصميم منظومات الحماية من الصواعق.</span><span class="en">Earthing studies and lightning protection design.</span></p>
+<span class="tag">Protection</span><span class="tag">Safety</span>
+</div>
+
+<div class="project">
+<h3><span class="ar">دراسات اللوحات الكهربائية</span><span class="en">Electrical Panel Studies</span></h3>
+<p><span class="ar">دراسة الأحمال واختيار القواطع والكابلات ومخططات التوزيع.</span><span class="en">Load studies, breaker and cable selection, distribution diagrams.</span></p>
+<span class="tag">Panels</span><span class="tag">Studies</span>
+</div>
+
+</div>
+
+<p style="font-size:12px;color:#667487;margin-top:18px">
+<span class="ar">ملاحظة: هذه مجالات ونماذج عرض أولية، ويُرجى استبدالها بصور وملفات المشاريع الفعلية قبل النشر باعتبارها أعمالاً منفذة.</span>
+<span class="en">Note: These are initial portfolio categories. Replace them with actual project materials before presenting them as completed work.</span>
+</p>
+
+</div>
+</section>
+
+<!-- التواصل -->
+<section class="section contact" id="contact">
+<div class="wrap contactbox">
+
+<div>
+<h2>
+<span class="ar">يسعدني تواصلكم</span>
+<span class="en">Let's Get in Touch</span>
+</h2>
+
+<p class="sub">
+<span class="ar">للاستفسارات الهندسية وطلبات التصميم والدراسات والإشراف على المشاريع.</span>
+<span class="en">For engineering enquiries, design requests, technical studies and project supervision.</span>
+</p>
+
+<div class="contact-note">
+<strong>WhatsApp:</strong> +967 771 665 711
+<br>
+<strong>Phone:</strong> +967 771 665 711
+</div>
+
+</div>
+
+<div class="actions">
+<a class="btn whatsapp"
+href="https://wa.me/967771665711?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%20%D8%B4%D9%83%D8%B1%D9%8A%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85%20%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9"
+target="_blank" rel="noopener">
+<span class="ar">تواصل عبر واتساب</span>
+<span class="en">Contact via WhatsApp</span>
+</a>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+© <span id="year"></span> SHUKRI ENGINEERING · Shukri Alsabaya
+<br>
+<span class="ar">جميع الحقوق محفوظة</span>
+<span class="en">All Rights Reserved</span>
+</footer>
+
+<script>
+const b=document.getElementById('lang');
+
+b.addEventListener('click',()=>{
+document.body.classList.toggle('english');
+const en=document.body.classList.contains('english');
+document.documentElement.lang=en?'en':'ar';
+document.documentElement.dir=en?'ltr':'rtl';
+b.textContent=en?'العربية':'English';
+});
+
+document.getElementById('year').textContent=
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
