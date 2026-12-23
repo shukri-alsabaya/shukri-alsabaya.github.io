@@ -4,10 +4,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <meta name="description" content="المهندس شكري السبايا - مهندس كهرباء. تصميم الأنظمة الكهربائية والدراسات الفنية والطاقة الشمسية والتيار الخفيف والإشراف الهندسي.">
+
 <title>المهندس شكري السبايا | SHUKRI ENGINEERING</title>
 
-}
 <style>
 :root{
 --navy:#10243d;
@@ -17,34 +18,81 @@
 --muted:#667487;
 --paper:#f5f7fa;
 --white:#fff;
---line:#e4e9ef
+--line:#e4e9ef;
 }
+
 *{box-sizing:border-box}
+
 html{scroll-behavior:smooth}
+
 body{
-margin:0;font-family:Tahoma,Arial,sans-serif;
-background:var(--paper);color:var(--ink);line-height:1.8
+margin:0;
+font-family:Tahoma,Arial,sans-serif;
+background:var(--paper);
+color:var(--ink);
+line-height:1.8;
 }
+
 a{color:inherit;text-decoration:none}
+
 .wrap{width:min(1120px,92%);margin:auto}
+
+/* HEADER */
+
 .top{
-background:var(--navy);color:white;position:sticky;
-top:0;z-index:10;box-shadow:0 5px 18px #07182b24
+background:var(--navy);
+color:white;
+position:sticky;
+top:0;
+z-index:10;
+box-shadow:0 5px 18px #07182b24;
 }
+
 .nav{
-display:flex;align-items:center;justify-content:space-between;
-gap:18px;padding:13px 0
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:18px;
+padding:13px 0;
 }
+
 .brand{font-weight:800;letter-spacing:.3px}
+
 .brand small{
-display:block;color:#cbd7e4;font-size:11px;letter-spacing:1.2px
+display:block;
+color:#cbd7e4;
+font-size:11px;
+letter-spacing:1.2px;
 }
-.links{display:flex;gap:18px;align-items:center;font-size:13px}
+
+.links{
+display:flex;
+gap:18px;
+align-items:center;
+font-size:13px;
+}
+
 .links a{color:#e8eef5}
+
 .lang{
-border:1px solid #7890a8;background:transparent;color:white;
-border-radius:9px;padding:7px 12px;cursor:pointer
+border:1px solid #7890a8;
+background:transparent;
+color:white;
+border-radius:9px;
+padding:7px 12px;
+cursor:pointer;
 }
+
+/* HERO */
+
+.hero{
+background:linear-gradient(120deg,#0d2037,#183c5b 70%,#234b68);
+color:white;
+padding:78px 0 70px;
+position:relative;
+overflow:hidden;
+}
+
 .hero-layout{
 display:flex;
 align-items:center;
@@ -53,9 +101,7 @@ position:relative;
 z-index:1;
 }
 
-.hero-text{
-flex:1;
-}
+.hero-text{flex:1}
 
 .profile-frame{
 width:230px;
@@ -75,6 +121,330 @@ object-fit:cover;
 display:block;
 }
 
+.eyebrow{
+color:var(--gold);
+font-weight:bold;
+font-size:13px;
+}
+
+.hero h1{
+font-size:clamp(32px,5vw,54px);
+line-height:1.3;
+margin:12px 0;
+color:white;
+}
+
+.hero h2{
+color:#e5bd70;
+margin:0;
+font-size:clamp(18px,3vw,25px);
+}
+
+.hero p{
+max-width:700px;
+color:#fff;
+font-size:17px;
+line-height:2;
+}
+
+.actions{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-top:28px;
+}
+
+.btn{
+display:inline-block;
+padding:11px 19px;
+border-radius:9px;
+font-weight:bold;
+font-size:14px;
+text-align:center;
+}
+
+.primary{background:var(--gold);color:#14263a}
+
+.outline{
+border:2px solid white;
+color:var(--navy);
+background:white;
+}
+
+.whatsapp{background:#168b54;color:white}
+
+/* GENERAL SECTIONS */
+
+.section{padding:58px 0}
+
+.section h2{
+font-size:27px;
+color:var(--navy);
+margin:0 0 8px;
+}
+
+.sub{color:var(--muted);margin:0 0 25px}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:17px;
+}
+
+.card{
+background:white;
+border:1px solid var(--line);
+border-radius:15px;
+padding:22px;
+box-shadow:0 8px 24px #10243d08;
+transition:.25s;
+}
+
+.card:hover,.project:hover{
+transform:translateY(-4px);
+box-shadow:0 12px 25px #10243d14;
+}
+
+.num{
+color:var(--gold);
+font-weight:800;
+font-size:12px;
+}
+
+.card h3{
+color:var(--navy);
+margin:7px 0;
+font-size:18px;
+}
+
+.card p{
+color:var(--muted);
+font-size:14px;
+margin:0;
+}
+
+.details-link{
+display:inline-block;
+margin-top:15px;
+color:#98732e;
+font-weight:bold;
+font-size:13px;
+}
+
+/* ABOUT */
+
+.about{
+background:white;
+border-block:1px solid var(--line);
+}
+
+.aboutgrid{
+display:grid;
+grid-template-columns:1.2fr .8fr;
+gap:30px;
+align-items:center;
+}
+
+.panel{
+background:var(--navy);
+color:white;
+border-radius:16px;
+padding:25px;
+}
+
+.panel strong{color:var(--gold)}
+
+/* ELECTRICAL DESIGN DETAILS */
+
+.electrical-section{
+background:#edf2f7;
+border-block:1px solid var(--line);
+}
+
+.section-intro{
+max-width:850px;
+margin-bottom:28px;
+color:var(--muted);
+}
+
+.electrical-card{
+background:white;
+border:1px solid var(--line);
+border-radius:14px;
+padding:20px;
+}
+
+.electrical-card h3{
+color:var(--navy);
+margin:5px 0 8px;
+font-size:17px;
+}
+
+.electrical-card p{
+color:var(--muted);
+font-size:13px;
+margin:0;
+}
+
+.electrical-icon{
+font-size:27px;
+color:#b58b40;
+}
+
+/* WORK GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:18px;
+}
+
+.gallery-item{
+background:white;
+border:1px solid var(--line);
+border-radius:15px;
+overflow:hidden;
+}
+
+.gallery-placeholder{
+min-height:180px;
+background:#e8edf3;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+color:#53677d;
+}
+
+.gallery-placeholder img{
+width:100%;
+height:220px;
+object-fit:contain;
+display:block;
+background:#fff;
+}
+
+.gallery-info{padding:16px}
+
+.gallery-info h3{
+color:var(--navy);
+font-size:16px;
+margin:0 0 5px;
+}
+
+.gallery-info p{
+font-size:13px;
+color:var(--muted);
+margin:0;
+}
+
+.file-link{
+display:inline-block;
+margin-top:12px;
+padding:7px 13px;
+background:var(--navy);
+color:white;
+border-radius:7px;
+font-size:12px;
+font-weight:bold;
+}
+
+.gallery-note{
+background:#fff8e9;
+border:1px solid #f0dfb9;
+border-radius:10px;
+padding:14px;
+color:#755b2c;
+font-size:13px;
+margin-top:20px;
+}
+
+/* PROJECTS */
+
+.project{
+border:1px solid #e0e7ee;
+background:#fff;
+border-radius:14px;
+padding:20px;
+transition:.25s;
+}
+
+.project h3{
+margin:0 0 5px;
+color:var(--navy);
+}
+
+.project p{
+margin:0;
+color:var(--muted);
+font-size:14px;
+}
+
+.tag{
+display:inline-block;
+background:#eef3f7;
+color:#31506c;
+border-radius:20px;
+padding:4px 10px;
+font-size:11px;
+margin:10px 4px 0 0;
+}
+
+/* CONTACT */
+
+.contact{
+background:var(--navy);
+color:white;
+}
+
+.contact h2{color:white}
+
+.contact .sub{color:#cbd7e4}
+
+.contactbox{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.contact-note{
+color:#cbd7e4;
+font-size:15px;
+}
+
+.footer{
+background:#0b1a2b;
+color:#aebdca;
+text-align:center;
+padding:18px;
+font-size:12px;
+}
+
+/* LANGUAGE */
+
+.en{display:none}
+
+body.english{direction:ltr}
+
+body.english .ar{display:none}
+
+body.english .en{display:initial}
+
+body.english .links{font-size:12px}
+
+/* RESPONSIVE */
+
+@media(max-width:800px){
+.links{display:none}
+.grid{grid-template-columns:repeat(2,1fr)}
+.aboutgrid{grid-template-columns:1fr}
+.hero{padding:58px 0}
+.section{padding:43px 0}
+}
+
 @media(max-width:600px){
 .hero-layout{
 flex-direction:column-reverse;
@@ -87,135 +457,16 @@ width:185px;
 height:215px;
 }
 
-.hero .actions{
-justify-content:center;
+.hero .actions{justify-content:center}
+
+.gallery{grid-template-columns:1fr}
 }
-}
-background:linear-gradient(120deg,#0d2037,#183c5b 70%,#234b68);
-color:white;padding:78px 0 70px;position:relative;overflow:hidden
-}
-.hero:after{
-content:"";position:absolute;width:430px;height:430px;
-border:1px solid #ffffff1c;border-radius:50%;
-left:-120px;top:-180px;
-box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06
-}
-.eyebrow{color:var(--gold);font-weight:bold;font-size:13px}
-.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.3;margin:12px 0}
-.hero p{
-max-width:700px;
-color:#ffffff;
-font-size:17px;
-line-height:2;
-}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{
-display:inline-block;padding:11px 19px;border-radius:9px;
-font-weight:bold;font-size:14px;text-align:center
-}
-.primary{background:var(--gold);color:#14263a}
-.outline{
-border:2px solid #183653;
-color:#183653;
-background:#ffffff;
-}
-.whatsapp{background:#168b54;color:white}
-.section{padding:58px 0}
-.section h2{font-size:27px;color:var(--navy);margin:0 0 8px}
-.sub{color:var(--muted);margin:0 0 25px}
-.grid{
-display:grid;grid-template-columns:repeat(3,1fr);gap:17px
-}
-.card{
-background:white;border:1px solid var(--line);border-radius:15px;
-padding:22px;box-shadow:0 8px 24px #10243d08
-}
-.num{color:var(--gold);font-weight:800;font-size:12px}
-.card h3{color:var(--navy);margin:7px 0;font-size:18px}
-.card p{color:var(--muted);font-size:14px;margin:0}
-.about{background:white;border-block:1px solid var(--line)}
-.aboutgrid{
-display:grid;grid-template-columns:1.2fr .8fr;gap:30px;
-align-items:center
-}
-.panel{
-background:var(--navy);color:white;border-radius:16px;padding:25px
-}
-.panel strong{color:var(--gold)}
-.project{
-border:1px solid #e0e7ee;background:#fff;
-border-radius:14px;padding:20px
-}
-.project h3{margin:0 0 5px;color:var(--navy)}
-.project p{margin:0;color:var(--muted);font-size:14px}
-.tag{
-display:inline-block;background:#eef3f7;color:#31506c;
-border-radius:20px;padding:4px 10px;font-size:11px;
-margin:10px 4px 0 0
-}
-.contact{background:var(--navy);color:white}
-.contact h2{color:white}
-.contact .sub{color:#cbd7e4}
-.contactbox{
-display:flex;align-items:center;justify-content:space-between;
-gap:20px;flex-wrap:wrap
-}
-.contact-note{color:#cbd7e4;font-size:15px}
-.footer{
-background:#0b1a2b;color:#aebdca;
-text-align:center;padding:18px;font-size:12px
-}
-.en{display:none}
-body.english{direction:ltr}
-body.english .ar{display:none}
-body.english .en{display:initial}
-body.english .links{font-size:12px}
-@media(max-width:800px){
-.links{display:none}
-.grid{grid-template-columns:repeat(2,1fr)}
-.aboutgrid{grid-template-columns:1fr}
-.hero{padding:58px 0}
-.section{padding:43px 0}
-}
+
 @media(max-width:520px){
 .grid{grid-template-columns:1fr}
 .hero p{font-size:15px}
 .nav{padding:11px 0}
 }
-    
-/* تحسين وضوح النصوص في الواجهة الرئيسية */
-
-.hero {
-    background: linear-gradient(120deg, #0d2037, #183c5b 70%, #234b68) !important;
-    color: #ffffff !important;
-    padding: 78px 0 70px;
-    position: relative;
-    overflow: hidden;
-}
-
-.hero h1 {
-    color: #ffffff !important;
-}
-
-.hero h2 {
-    color: #e5bd70 !important;
-}
-
-.hero p {
-    color: #ffffff !important;
-    font-weight: 500;
-}
-
-.hero .eyebrow {
-    color: #f0c66e !important;
-}
-
-.hero .outline {
-    color: #10243d !important;
-    background: #ffffff !important;
-    border: 2px solid #ffffff !important;
-}
-
 </style>
 </head>
 
@@ -223,6 +474,7 @@ body.english .links{font-size:12px}
 
 <header class="top">
 <div class="wrap nav">
+
 <a class="brand" href="#home">
 SHUKRI ENGINEERING
 <small>ENGINEERING PORTFOLIO</small>
@@ -231,21 +483,22 @@ SHUKRI ENGINEERING
 <nav class="links">
 <a href="#about"><span class="ar">نبذة عني</span><span class="en">About</span></a>
 <a href="#services"><span class="ar">الخدمات</span><span class="en">Services</span></a>
+<a href="#electrical-design"><span class="ar">التصميم الكهربائي</span><span class="en">Electrical Design</span></a>
 <a href="#projects"><span class="ar">المشاريع</span><span class="en">Projects</span></a>
 <a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
 </nav>
 
 <button class="lang" id="lang">English</button>
+
 </div>
 </header>
 
 <main>
 
+<!-- HOME -->
 
-<!-- الصفحة الرئيسية -->
 <section class="hero" id="home">
 <div class="wrap">
-
 <div class="hero-layout">
 
 <div class="hero-text">
@@ -260,7 +513,7 @@ SHUKRI ENGINEERING
 <span class="en">Engineer Shukri Alsabaya</span>
 </h1>
 
-<h2 style="color:#e5bd70;margin:0;font-size:clamp(18px,3vw,25px)">
+<h2>
 <span class="ar">مهندس كهرباء</span>
 <span class="en">Electrical Engineer</span>
 </h2>
@@ -294,10 +547,8 @@ and engineering supervision of projects.
 <span class="en">WhatsApp Me</span>
 </a>
 </div>
-
 </div>
 
-<!-- الصورة الشخصية -->
 <div class="profile-frame">
 <img src="1797929326856.jpg"
 alt="المهندس شكري السبايا - Shukri Alsabaya">
@@ -307,8 +558,8 @@ alt="المهندس شكري السبايا - Shukri Alsabaya">
 </div>
 </section>
 
+<!-- ABOUT -->
 
-<!-- نبذة عني -->
 <section class="section" id="about">
 <div class="wrap aboutgrid">
 
@@ -374,16 +625,14 @@ Engineering Supervision
 
 <hr style="border:0;border-top:1px solid #ffffff30">
 
-<small>
-<span class="ar">SHUKRI ENGINEERING – معرض الأعمال الهندسية</span>
-<span class="en">SHUKRI ENGINEERING – Engineering Portfolio</span>
-</small>
+<small>SHUKRI ENGINEERING – Engineering Portfolio</small>
 </div>
 
 </div>
 </section>
 
-<!-- الخدمات -->
+<!-- SERVICES -->
+
 <section class="section" id="services">
 <div class="wrap">
 
@@ -403,6 +652,10 @@ Engineering Supervision
 <div class="num">01 / ELECTRICAL</div>
 <h3><span class="ar">التصميم الكهربائي</span><span class="en">Electrical Design</span></h3>
 <p><span class="ar">تصميم الإنارة والقوى والمخارج وتوزيع الأحمال واللوحات الكهربائية.</span><span class="en">Lighting, power, outlets, load distribution and electrical panels.</span></p>
+<a class="details-link" href="#electrical-design">
+<span class="ar">تفاصيل الخدمة ←</span>
+<span class="en">Explore Service →</span>
+</a>
 </div>
 
 <div class="card">
@@ -451,7 +704,209 @@ Engineering Supervision
 </div>
 </section>
 
-<!-- معرض المشاريع -->
+<!-- ELECTRICAL DESIGN DETAILS -->
+
+<section class="section electrical-section" id="electrical-design">
+<div class="wrap">
+
+<h2>
+<span class="ar">التصميم الكهربائي</span>
+<span class="en">Electrical Design</span>
+</h2>
+
+<p class="section-intro">
+<span class="ar">
+إعداد التصاميم والمخططات الكهربائية المتكاملة للمباني والمشاريع الهندسية،
+بدءاً من دراسة الأحمال الكهربائية وتوزيع الإنارة والقوى،
+مروراً بتصميم لوحات التوزيع وشبكات الكابلات وأنظمة التأريض والحماية،
+وصولاً إلى إعداد المخططات التنفيذية وجداول الكميات والمواصفات الفنية.
+</span>
+<span class="en">
+Preparation of integrated electrical designs and engineering drawings
+for buildings and projects, including load studies, lighting and power
+distribution, electrical panels, cable networks, earthing and protection
+systems, construction drawings, BOQs and technical specifications.
+</span>
+</p>
+
+<div class="grid">
+
+<div class="electrical-card">
+<div class="electrical-icon">✦</div>
+<h3><span class="ar">تصميم أنظمة الإنارة</span><span class="en">Lighting Design</span></h3>
+<p>
+<span class="ar">توزيع وحدات الإنارة الداخلية والخارجية، دراسة مستويات الإضاءة، واختيار وحدات الإنارة المناسبة للمباني.</span>
+<span class="en">Interior and exterior lighting layouts, illumination studies and luminaire selection.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">⚡</div>
+<h3><span class="ar">تصميم القوى الكهربائية</span><span class="en">Electrical Power Design</span></h3>
+<p>
+<span class="ar">توزيع مخارج القوى والمقابس الكهربائية وتصميم دوائر التغذية للأحمال المختلفة.</span>
+<span class="en">Power outlets, socket layouts and electrical circuits for different loads.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">▤</div>
+<h3><span class="ar">لوحات التوزيع الكهربائية</span><span class="en">Distribution Boards</span></h3>
+<p>
+<span class="ar">إعداد جداول اللوحات وتوزيع الدوائر واختيار القواطع وأجهزة الحماية المناسبة.</span>
+<span class="en">Panel schedules, circuit distribution, breakers and protection devices.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">⌁</div>
+<h3><span class="ar">دراسة الأحمال الكهربائية</span><span class="en">Electrical Load Studies</span></h3>
+<p>
+<span class="ar">حصر الأحمال، حساب الطلب المتوقع، وتحديد سعات التغذية واللوحات الرئيسية والفرعية.</span>
+<span class="en">Load schedules, demand calculations and supply capacity assessment.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">⌁</div>
+<h3><span class="ar">تصميم الكابلات ومساراتها</span><span class="en">Cables & Cable Routes</span></h3>
+<p>
+<span class="ar">حساب مقاطع الكابلات وهبوط الجهد وتحديد مسارات التمديدات الكهربائية.</span>
+<span class="en">Cable sizing, voltage-drop calculations and cable routing.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">⏚</div>
+<h3><span class="ar">التأريض والحماية</span><span class="en">Earthing & Protection</span></h3>
+<p>
+<span class="ar">تصميم شبكات التأريض والربط الكهربائي وأنظمة الحماية من الصواعق.</span>
+<span class="en">Earthing networks, bonding and lightning protection systems.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">↔</div>
+<h3><span class="ar">أنظمة التغذية الاحتياطية</span><span class="en">Backup Power Systems</span></h3>
+<p>
+<span class="ar">تصميم أنظمة المولدات والتحويل الآلي ATS وربط مصادر التغذية المختلفة.</span>
+<span class="en">Generator systems, automatic transfer switches and power-source integration.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">☀</div>
+<h3><span class="ar">الأنظمة الشمسية وUPS</span><span class="en">Solar & UPS Systems</span></h3>
+<p>
+<span class="ar">دراسة الأحمال واختيار المحولات والبطاريات وتحديد سعات أنظمة الطاقة الاحتياطية.</span>
+<span class="en">Load studies, inverter and battery selection, backup capacity calculations.</span>
+</p>
+</div>
+
+<div class="electrical-card">
+<div class="electrical-icon">▧</div>
+<h3><span class="ar">المخططات التنفيذية والمواصفات</span><span class="en">Construction Drawings & Specifications</span></h3>
+<p>
+<span class="ar">إعداد المخططات التنفيذية وجداول الكميات والمواصفات الفنية للأعمال الكهربائية.</span>
+<span class="en">Construction drawings, bills of quantities and technical specifications.</span>
+</p>
+</div>
+
+</div>
+
+<!-- ELECTRICAL WORK GALLERY -->
+
+<div style="margin-top:45px">
+
+<h2 style="font-size:23px">
+<span class="ar">نماذج من أعمال التصميم الكهربائي</span>
+<span class="en">Electrical Design Portfolio</span>
+</h2>
+
+<p class="sub">
+<span class="ar">معرض للمخططات والدراسات الكهربائية التي يتم إضافتها إلى الموقع.</span>
+<span class="en">A gallery of electrical drawings and studies.</span>
+</p>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<div class="gallery-placeholder">
+<img src="images/lighting-plan.jpg"
+alt="مخطط توزيع الإنارة"
+onerror="this.style.display='none';this.parentElement.innerHTML='أضف صورة مخطط توزيع الإنارة هنا';">
+</div>
+<div class="gallery-info">
+<h3><span class="ar">مخطط توزيع الإنارة</span><span class="en">Lighting Layout</span></h3>
+<p><span class="ar">مخطط توزيع وحدات الإنارة والدوائر الكهربائية.</span><span class="en">Lighting fixtures and circuit layout.</span></p>
+<a class="file-link" href="pdf/lighting-plan.pdf" target="_blank">
+<span class="ar">عرض ملف PDF</span><span class="en">View PDF</span>
+</a>
+</div>
+</div>
+
+<div class="gallery-item">
+<div class="gallery-placeholder">
+<img src="images/power-plan.jpg"
+alt="مخطط القوى الكهربائية"
+onerror="this.style.display='none';this.parentElement.innerHTML='أضف صورة مخطط القوى الكهربائية هنا';">
+</div>
+<div class="gallery-info">
+<h3><span class="ar">مخطط القوى الكهربائية</span><span class="en">Power Layout</span></h3>
+<p><span class="ar">مخطط توزيع المقابس ومخارج القوى الكهربائية.</span><span class="en">Power outlets and socket distribution.</span></p>
+<a class="file-link" href="pdf/power-plan.pdf" target="_blank">
+<span class="ar">عرض ملف PDF</span><span class="en">View PDF</span>
+</a>
+</div>
+</div>
+
+<div class="gallery-item">
+<div class="gallery-placeholder">
+<img src="images/single-line.jpg"
+alt="مخطط أحادي الخط"
+onerror="this.style.display='none';this.parentElement.innerHTML='أضف صورة مخطط أحادي الخط هنا';">
+</div>
+<div class="gallery-info">
+<h3>Single Line Diagram</h3>
+<p><span class="ar">مخطط أحادي الخط لتوضيح منظومة التوزيع الكهربائي.</span><span class="en">Electrical distribution single-line diagram.</span></p>
+<a class="file-link" href="pdf/single-line.pdf" target="_blank">
+<span class="ar">عرض ملف PDF</span><span class="en">View PDF</span>
+</a>
+</div>
+</div>
+
+<div class="gallery-item">
+<div class="gallery-placeholder">
+<img src="images/load-schedule.jpg"
+alt="جدول الأحمال الكهربائية"
+onerror="this.style.display='none';this.parentElement.innerHTML='أضف صورة جدول الأحمال هنا';">
+</div>
+<div class="gallery-info">
+<h3><span class="ar">جداول الأحمال الكهربائية</span><span class="en">Electrical Load Schedules</span></h3>
+<p><span class="ar">جداول الأحمال وتوزيع الدوائر على لوحات التوزيع.</span><span class="en">Load schedules and distribution board circuits.</span></p>
+<a class="file-link" href="pdf/load-schedule.pdf" target="_blank">
+<span class="ar">عرض ملف PDF</span><span class="en">View PDF</span>
+</a>
+</div>
+</div>
+
+</div>
+
+<div class="gallery-note">
+<span class="ar">
+ملاحظة: الصور والملفات أعلاه عبارة عن أماكن مخصصة لإضافة أعمالك الفعلية. يجب رفع الصور وملفات PDF إلى المستودع بالأسماء الموضحة قبل نشرها.
+</span>
+<span class="en">
+Note: These are placeholders for your actual work. Upload your drawings and PDF files using the specified filenames before publishing.
+</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
 <section class="section about" id="projects">
 <div class="wrap">
 
@@ -461,14 +916,8 @@ Engineering Supervision
 </h2>
 
 <p class="sub">
-<span class="ar">
-نماذج من مجالات المشاريع التي يمكن عرض الدراسات والمخططات
-والصور والملفات الفنية الخاصة بها.
-</span>
-<span class="en">
-Project categories for displaying engineering studies,
-drawings, images and technical documents.
-</span>
+<span class="ar">نماذج من مجالات المشاريع التي يمكن عرض الدراسات والمخططات والصور والملفات الفنية الخاصة بها.</span>
+<span class="en">Project categories for displaying engineering studies, drawings, images and technical documents.</span>
 </p>
 
 <div class="grid">
@@ -512,14 +961,15 @@ drawings, images and technical documents.
 </div>
 
 <p style="font-size:12px;color:#667487;margin-top:18px">
-<span class="ar">ملاحظة: هذه مجالات ونماذج عرض أولية، ويُرجى استبدالها بصور وملفات المشاريع الفعلية قبل النشر باعتبارها أعمالاً منفذة.</span>
-<span class="en">Note: These are initial portfolio categories. Replace them with actual project materials before presenting them as completed work.</span>
+<span class="ar">هذه مجالات عرض أولية، ويُرجى استخدام صور وملفات المشاريع الفعلية عند تقديمها كأعمال منفذة.</span>
+<span class="en">These are initial portfolio categories. Use actual project materials when presenting completed work.</span>
 </p>
 
 </div>
 </section>
 
-<!-- التواصل -->
+<!-- CONTACT -->
+
 <section class="section contact" id="contact">
 <div class="wrap contactbox">
 
@@ -538,8 +988,9 @@ drawings, images and technical documents.
 <strong>WhatsApp:</strong> +967 771 665 711
 <br>
 <strong>Phone:</strong> +967 771 665 711
+<br>
+<strong>Email:</strong> alsabaia8821@gmail.com
 </div>
-
 </div>
 
 <div class="actions">
