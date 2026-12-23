@@ -1,0 +1,340 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تفاصيل المشروع | SHUKRI ENGINEERING</title>
+
+<style>
+:root{
+--navy:#10243d;
+--gold:#d7ad59;
+--paper:#f5f7fa;
+--muted:#667487;
+--line:#e4e9ef;
+}
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Tahoma,Arial,sans-serif;
+background:var(--paper);
+color:#1d2938;
+line-height:1.8;
+}
+.wrap{width:min(1000px,92%);margin:auto}
+header{
+background:var(--navy);
+color:white;
+padding:20px 0;
+}
+.brand{font-weight:bold;font-size:21px}
+.brand small{display:block;font-size:11px;color:#cbd7e4}
+.lang{
+float:left;
+background:transparent;
+color:white;
+border:1px solid #7890a8;
+border-radius:8px;
+padding:7px 12px;
+}
+.hero{
+background:linear-gradient(120deg,#10243d,#234b68);
+color:white;
+padding:38px 0;
+}
+.hero h1{font-size:28px;margin:8px 0}
+.hero p{color:#e0e8ef}
+.num{color:var(--gold);font-weight:bold;font-size:12px}
+.section{padding:30px 0}
+.panel{
+background:white;
+padding:24px;
+border-radius:15px;
+border:1px solid var(--line);
+margin-bottom:20px;
+}
+h2{color:var(--navy)}
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+.photo{
+background:#eaf0f4;
+border-radius:12px;
+overflow:hidden;
+min-height:170px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:var(--muted);
+text-align:center;
+}
+.photo img{
+width:100%;
+display:block;
+cursor:zoom-in;
+}
+.btn{
+display:inline-block;
+background:var(--navy);
+color:white;
+padding:10px 17px;
+border-radius:8px;
+margin:5px;
+font-size:14px;
+}
+.back{
+color:var(--navy);
+border:1px solid var(--navy);
+background:white;
+}
+footer{
+background:#0b1a2b;
+color:#cbd7e4;
+text-align:center;
+padding:18px;
+font-size:12px;
+}
+.en{display:none}
+body.english{direction:ltr}
+body.english .ar{display:none}
+body.english .en{display:initial}
+.viewer{
+display:none;
+position:fixed;
+inset:0;
+background:#000e;
+z-index:20;
+align-items:center;
+justify-content:center;
+padding:15px;
+}
+.viewer img{
+max-width:100%;
+max-height:90vh;
+object-fit:contain;
+}
+.viewer.show{display:flex}
+.viewer button{
+position:absolute;
+top:15px;
+right:15px;
+font-size:25px;
+background:white;
+border:0;
+border-radius:8px;
+padding:5px 15px;
+}
+@media(max-width:600px){
+.gallery{grid-template-columns:1fr}
+.hero h1{font-size:23px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="wrap">
+<button class="lang" id="lang">English</button>
+<div class="brand">
+SHUKRI ENGINEERING
+<small>ENGINEERING PORTFOLIO</small>
+</div>
+</div>
+</header>
+
+<section class="hero">
+<div class="wrap">
+<div class="num">PROJECT DETAILS</div>
+<h1 id="title"></h1>
+<p id="description"></p>
+</div>
+</section>
+
+<main class="section">
+<div class="wrap">
+
+<div class="panel">
+<h2>
+<span class="ar">نبذة عن المشروع</span>
+<span class="en">Project Overview</span>
+</h2>
+<p id="overview"></p>
+</div>
+
+<div class="panel">
+<h2>
+<span class="ar">نطاق الأعمال الهندسية</span>
+<span class="en">Engineering Scope</span>
+</h2>
+<ul id="scope"></ul>
+</div>
+
+<div class="panel">
+<h2>
+<span class="ar">معرض المخططات والصور</span>
+<span class="en">Drawings & Images Gallery</span>
+</h2>
+<div class="gallery" id="gallery"></div>
+</div>
+
+<div class="panel">
+<h2>
+<span class="ar">الملفات الهندسية</span>
+<span class="en">Engineering Documents</span>
+</h2>
+<div id="documents"></div>
+</div>
+
+<a class="btn back" id="back" href="specialty.html?type=lighting">
+<span class="ar">العودة إلى المشاريع</span>
+<span class="en">Back to Projects</span>
+</a>
+
+</div>
+</main>
+
+<div class="viewer" id="viewer">
+<button onclick="closeViewer()">×</button>
+<img id="largeImage" alt="Engineering drawing">
+</div>
+
+<footer>
+SHUKRI ENGINEERING · Shukri Alsabaya
+</footer>
+
+<script>
+
+const projects={
+
+"lighting-01":{
+titleAr:"مشروع إنارة مبنى سكني",
+titleEn:"Residential Lighting Project",
+descAr:"تصميم وتوزيع وحدات الإنارة للمبنى السكني.",
+descEn:"Lighting design and distribution for a residential building.",
+overviewAr:"يتم هنا عرض الدراسة والمخططات التنفيذية الخاصة بتصميم الإنارة.",
+overviewEn:"Lighting studies and execution drawings are presented here.",
+scopeAr:[
+"توزيع وحدات الإنارة الداخلية.",
+"تحديد مواقع مفاتيح الإنارة.",
+"دراسة دوائر الإنارة.",
+"إعداد المخططات التنفيذية."
+],
+scopeEn:[
+"Interior lighting distribution.",
+"Lighting switch locations.",
+"Lighting circuit studies.",
+"Preparation of execution drawings."
+],
+images:[],
+pdf:"",
+back:"lighting"
+},
+
+"lighting-02":{
+titleAr:"مشروع إنارة مسجد",
+titleEn:"Mosque Lighting Project",
+descAr:"تصميم منظومة الإنارة للمساجد.",
+descEn:"Mosque lighting system design.",
+overviewAr:"مساحة لعرض المخططات والدراسات الفنية الخاصة بالمشروع.",
+overviewEn:"A space for displaying project drawings and technical studies.",
+scopeAr:[
+"توزيع وحدات الإنارة.",
+"اختيار وحدات الإنارة المناسبة.",
+"إعداد المخططات التنفيذية.",
+"إعداد جداول وحدات الإنارة."
+],
+scopeEn:[
+"Lighting fixture distribution.",
+"Lighting fixture selection.",
+"Execution drawings.",
+"Lighting fixture schedules."
+],
+images:[],
+pdf:"",
+back:"lighting"
+}
+
+};
+
+const id=new URLSearchParams(location.search).get("id");
+const p=projects[id]||projects["lighting-01"];
+
+let english=false;
+
+function render(){
+
+document.getElementById("title").textContent=
+english?p.titleEn:p.titleAr;
+
+document.getElementById("description").textContent=
+english?p.descEn:p.descAr;
+
+document.getElementById("overview").textContent=
+english?p.overviewEn:p.overviewAr;
+
+document.getElementById("scope").innerHTML=
+(english?p.scopeEn:p.scopeAr)
+.map(x=>"<li>"+x+"</li>").join("");
+
+document.getElementById("back").href=
+"specialty.html?type="+p.back;
+
+const gallery=document.getElementById("gallery");
+
+if(!p.images.length){
+gallery.innerHTML=
+'<div class="photo">'+
+(english?
+'Project drawings will appear here':
+'ستظهر صور المخططات الهندسية هنا بعد إضافتها')+
+'</div>';
+}else{
+gallery.innerHTML=p.images.map(src=>
+'<div class="photo">'+
+'<img src="'+src+'" onclick="openViewer(this.src)" alt="Project drawing">'+
+'</div>'
+).join("");
+}
+
+const docs=document.getElementById("documents");
+
+docs.innerHTML=p.pdf?
+'<a class="btn" href="'+p.pdf+'" target="_blank">'+
+(english?'View PDF':'عرض ملف PDF')+'</a>'+
+'<a class="btn" href="'+p.pdf+'" download>'+
+(english?'Download PDF':'تحميل PDF')+'</a>'
+:
+'<p style="color:#667487">'+
+(english?'Project PDF will be added later':
+'سيتم إضافة ملفات PDF الخاصة بالمشروع لاحقاً')+
+'</p>';
+}
+
+document.getElementById("lang").onclick=()=>{
+english=!english;
+document.body.classList.toggle("english",english);
+document.documentElement.lang=english?"en":"ar";
+document.documentElement.dir=english?"ltr":"rtl";
+document.getElementById("lang").textContent=
+english?"العربية":"English";
+render();
+};
+
+function openViewer(src){
+document.getElementById("largeImage").src=src;
+document.getElementById("viewer").classList.add("show");
+}
+
+function closeViewer(){
+document.getElementById("viewer").classList.remove("show");
+}
+
+render();
+
+</script>
+</body>
+</html>
