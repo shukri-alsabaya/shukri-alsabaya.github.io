@@ -44,7 +44,52 @@ display:block;color:#cbd7e4;font-size:11px;letter-spacing:1.2px
 border:1px solid #7890a8;background:transparent;color:white;
 border-radius:9px;padding:7px 12px;cursor:pointer
 }
-.hero{
+.hero{.hero-layout{
+display:flex;
+align-items:center;
+gap:40px;
+position:relative;
+z-index:1;
+}
+
+.hero-text{
+flex:1;
+}
+
+.profile-frame{
+width:230px;
+height:270px;
+flex-shrink:0;
+border:4px solid var(--gold);
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 12px 35px #0005;
+background:#183653;
+}
+
+.profile-frame img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+@media(max-width:600px){
+.hero-layout{
+flex-direction:column-reverse;
+text-align:center;
+gap:25px;
+}
+
+.profile-frame{
+width:185px;
+height:215px;
+}
+
+.hero .actions{
+justify-content:center;
+}
+}
 background:linear-gradient(120deg,#0d2037,#183c5b 70%,#234b68);
 color:white;padding:78px 0 70px;position:relative;overflow:hidden
 }
@@ -154,7 +199,7 @@ SHUKRI ENGINEERING
 
 <!-- الصفحة الرئيسية -->
 <section class="hero" id="home">
-<div class="wrap">
+<div class="wrap">https://wa.me/967771665711
 
 <div class="eyebrow">
 <span class="ar">معرض الأعمال الهندسية</span>
